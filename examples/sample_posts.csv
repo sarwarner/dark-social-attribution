@@ -1,0 +1,9 @@
+post_id,timestamp,platform,hook,impressions,bookmarks,reposts,replies,utm_sessions,utm_signups
+x-1101,2026-11-09T15:10:00Z,x,We cut onboarding from 9 steps to 2. Thread on what we removed,182000,4100,690,210,140,9
+nl-1102,2026-11-10T13:00:00Z,substack,Weekly product notes #47,26000,120,40,15,310,21
+x-1103,2026-11-12T09:30:00Z,x,Hot take: most dashboards are vanity,95000,380,210,340,35,2
+x-1104,2026-11-13T17:05:00Z,x,Open-sourcing our pricing calculator,140000,2600,520,160,120,6
+x-1105,2026-11-13T18:40:00Z,x,Follow-up: how the calculator works,41000,210,60,40,25,1
+pod-1106,2026-11-15T07:00:00Z,podcast,Founder interview: building in public,12000,0,30,10,15,1
+x-1107,2026-11-18T14:20:00Z,x,"Screenshot of our churn chart, no context",60000,300,90,80,20,1
+x-1108,2026-11-19T16:00:00Z,x,The 3 emails that doubled activation,120000,3300,430,190,90,5
